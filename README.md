@@ -68,6 +68,7 @@ The list of websites where you can quickly grasp a basic financial information a
 
 * [13F Insight](https://13finsight.com/) - tracks institutional investor 13F holdings with AI-powered analysis, position change alerts, and filing summaries. A useful complement to WhaleWisdom for following smart money.
 * [WhaleWisdom](https://whalewisdom.com) - an aggregator of [13F filings](https://en.wikipedia.org/wiki/Form_13F), that tracks buys & sells of famous and prominent investors. Could be a good source of investing ideas, especially for those who practice coattail investing.
+* [RetailVest](https://www.retailvest.com/stocks/13f-report) - free 13F portfolios and quarterly buys and sells of about 250 well-known investors, with consensus holdings, 13D/13G stakes and Form 4 insider trades. Each figure links to its SEC filing.
 * [Value Investors Club](https://www.valueinvestorsclub.com) - a place to exchange value investing ideas
 * [The Zen of Investing](http://thezenofinvesting.com) - list of upcoming spin-offs
 
